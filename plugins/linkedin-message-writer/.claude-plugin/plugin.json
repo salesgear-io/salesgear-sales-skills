@@ -1,7 +1,7 @@
 {
   "name": "linkedin-message-writer",
-  "displayName": "LinkedIn Message & Connection Request Writer",
-  "version": "0.1.0",
+  "displayName": "LinkedIn Message Writer by Salesgear (Unofficial)",
+  "version": "0.1.1",
   "description": "Writes LinkedIn connection notes, first messages after a prospect accepts, InMails and replies that start a conversation instead of pitching.",
   "author": {
     "name": "Salesgear",
