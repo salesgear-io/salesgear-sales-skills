@@ -1,0 +1,21 @@
+{
+  "name": "cold-email-writer",
+  "displayName": "Cold Email Writer for B2B Sales",
+  "version": "0.1.0",
+  "description": "Writes short B2B cold emails and prospecting sequences that are about the buyer, with one specific reason to write and one easy ask. Never invents facts.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "cold email",
+    "sales email"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sales-call-prep",
+  "displayName": "Sales Call Prep & Discovery Questions",
+  "version": "0.1.0",
+  "description": "Turns your notes, a prospect's website or LinkedIn into a one-page call brief: what they care about, five discovery questions, likely objections and the outcome to aim for.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "cold email",
+    "sales email"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

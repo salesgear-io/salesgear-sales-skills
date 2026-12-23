@@ -1,0 +1,21 @@
+{
+  "name": "cold-email-grader",
+  "displayName": "Cold Email Grader: Score and Fix Your Email",
+  "version": "0.1.0",
+  "description": "Scores a cold email out of 30 on relevance, length, the ask and how human it sounds, names the weakest line, and returns a fixed version.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "cold email",
+    "sales email"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

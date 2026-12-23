@@ -1,0 +1,21 @@
+{
+  "name": "abm-account-plan",
+  "displayName": "ABM Account Plan for B2B Sales",
+  "version": "0.1.0",
+  "description": "Builds an account-based marketing plan for one target account: why now, the buying committee, your angle, five plays for the next 30 days and what success looks like.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "sales calls",
+    "abm"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

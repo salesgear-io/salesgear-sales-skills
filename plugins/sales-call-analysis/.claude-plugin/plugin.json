@@ -1,0 +1,21 @@
+{
+  "name": "sales-call-analysis",
+  "displayName": "Sales Call Analysis & Coaching",
+  "version": "0.1.0",
+  "description": "Analyses a sales call transcript: summary, the buyer's own words on pain and timeline, MEDDICC qualification, coaching for the rep, deal risks, next steps and a follow-up email.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "sales calls",
+    "abm"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

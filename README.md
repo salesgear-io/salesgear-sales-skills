@@ -1,0 +1,22 @@
+# Free sales skills for Claude, by Salesgear
+
+Eleven free skills for salespeople, SDRs, account executives and founders. Each one is its
+own plugin under `plugins/`, so you can install only what you need.
+
+| Plugin | What it does |
+|---|---|
+| `unslop-emails` | Remove AI slop from sales emails |
+| `cold-email-writer` | Write B2B cold emails and sequences |
+| `cold-email-grader` | Score a cold email out of 30 and fix it |
+| `follow-up-email-writer` | Follow-ups that add something new |
+| `linkedin-message-writer` | Connection notes, first messages, InMails |
+| `cold-calling-script` | Cold call talk tracks, voicemail, brush-offs |
+| `sales-call-prep` | One-page brief and discovery questions |
+| `sales-call-analysis` | Transcript analysis, coaching, follow-up email |
+| `objection-handling` | Honest answers to common objections |
+| `conversation-starters` | Specific icebreakers for a prospect |
+| `abm-account-plan` | Account-based plan for one target account |
+
+None of them run scripts or send data anywhere. MIT licensed.
+
+Made by [Salesgear](https://www.salesgear.io).

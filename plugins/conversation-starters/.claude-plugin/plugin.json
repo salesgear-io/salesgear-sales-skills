@@ -1,0 +1,21 @@
+{
+  "name": "conversation-starters",
+  "displayName": "Conversation Starters & Icebreakers for Sales",
+  "version": "0.1.0",
+  "description": "Turns a prospect's LinkedIn profile, posts, company news or your notes into five specific conversation starters for emails, LinkedIn messages and cold calls.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io",
+  "keywords": [
+    "sales",
+    "b2b",
+    "prospecting",
+    "outreach",
+    "sales calls",
+    "abm"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
