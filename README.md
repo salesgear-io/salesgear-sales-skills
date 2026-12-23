@@ -23,7 +23,7 @@ own plugin under `plugins/`, so you can install only what you need.
 ## Install in Claude Code
 
 ```
-/plugin marketplace add OWNER/salesgear-sales-skills
+/plugin marketplace add developer943/salesgear-sales-skills
 /plugin install unslop-emails@salesgear-sales-skills
 ```
 
