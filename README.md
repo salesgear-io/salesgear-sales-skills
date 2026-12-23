@@ -1,6 +1,6 @@
 # Free sales skills for Claude, by Salesgear
 
-Fifteen free skills for salespeople, SDRs, account executives and founders. Each one is its
+Fourteen free skills for salespeople, SDRs, account executives and founders. Each one is its
 own plugin under `plugins/`, so you can install only what you need.
 
 | Plugin | What it does |
@@ -18,7 +18,6 @@ own plugin under `plugins/`, so you can install only what you need.
 | `abm-account-plan` | Account-based plan for one target account |
 | `go-to-market-plan` | GTM plan and 30-60-90 day plan for sales and marketing leaders |
 | `rfp-response-writer` | Answer RFPs and security questionnaires |
-| `meddicc-deal-qualification` | Score a deal with MEDDICC, BANT or SPICED |
 | `sales-battlecard` | One-page competitive battlecard |
 
 ## Install in Claude Code

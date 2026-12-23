@@ -74,11 +74,6 @@
       "description": "Answers RFPs, RFIs and vendor or security questionnaires from your own material, tags each answer by confidence, flags what needs input, and drafts the executive summary."
     },
     {
-      "name": "meddicc-deal-qualification",
-      "source": "./plugins/meddicc-deal-qualification",
-      "description": "Qualifies a deal with MEDDICC, MEDDPICC, BANT or SPICED from your notes, scores it, names the biggest gap and the next three actions, and writes the forecast note."
-    },
-    {
       "name": "sales-battlecard",
       "source": "./plugins/sales-battlecard",
       "description": "Builds a one-page competitive battlecard: when you win and lose, your angle, trap-setting questions, objection answers and what not to say. Sourced, honest and dated."
