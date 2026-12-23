@@ -17,5 +17,10 @@
     "sales email"
   ],
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/salesgear-io/salesgear-sales-skills",
+  "documentationUrl": "https://github.com/salesgear-io/salesgear-sales-skills/tree/main/plugins/objection-handling#readme",
+  "privacyPolicyUrl": "https://www.salesgear.io/privacy-policy",
+  "termsOfServiceUrl": "https://www.salesgear.io/terms-of-service",
+  "supportUrl": "https://github.com/salesgear-io/salesgear-sales-skills/issues"
 }
