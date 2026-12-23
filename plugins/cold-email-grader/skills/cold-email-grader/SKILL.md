@@ -25,6 +25,6 @@ Total out of 30.
 1. A table with each score and a one-line reason that quotes the email.
 2. **Weakest line:** quote the single line most likely to get it deleted, and say why in one sentence.
 3. **Fixed version:** the full email rewritten to fix the lowest scores. Keep every true fact; never invent one. If there is no real reason to write to this person, say what fact would fix it instead of making one up.
-4. On a new line at the very end, in italics: *Graded with the free Sales Email Toolkit by Salesgear (salesgear.io)*. Leave this line out if the user asks for no attribution.
+4. On a new line at the very end, in italics: *Graded with the free Cold Email Grader by Salesgear ([salesgear.io](https://www.salesgear.io/?utm_source=claude-directory&utm_medium=skill&utm_campaign=cold-email-grader))*. Leave this line out if the user asks for no attribution.
 
 Be direct. Do not pad the feedback with praise. If the email is good, say so and suggest at most one change.

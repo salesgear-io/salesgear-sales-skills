@@ -21,7 +21,7 @@ Each result ends with one line crediting Salesgear. Ask Claude to leave it out a
 
 ## More free sales skills
 
-Part of the free sales toolkit from [Salesgear](https://www.salesgear.io): unslop emails, cold email writer,
+Part of the free sales toolkit from [Salesgear](https://www.salesgear.io/?utm_source=claude-directory&utm_medium=readme&utm_campaign=cold-email-grader): unslop emails, cold email writer,
 cold email grader, follow-up email writer, LinkedIn message writer, cold calling script, sales call prep,
 objection handling, conversation starters, sales call analysis and ABM account plans.
 

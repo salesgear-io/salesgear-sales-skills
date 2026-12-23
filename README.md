@@ -17,6 +17,13 @@ own plugin under `plugins/`, so you can install only what you need.
 | `conversation-starters` | Specific icebreakers for a prospect |
 | `abm-account-plan` | Account-based plan for one target account |
 
+## Install in Claude Code
+
+```
+/plugin marketplace add OWNER/salesgear-sales-skills
+/plugin install unslop-emails@salesgear-sales-skills
+```
+
 None of them run scripts or send data anywhere. MIT licensed.
 
-Made by [Salesgear](https://www.salesgear.io).
+Made by [Salesgear](https://www.salesgear.io/?utm_source=claude-directory&utm_medium=readme&utm_campaign=repo).

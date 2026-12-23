@@ -1,0 +1,67 @@
+{
+  "name": "salesgear-sales-skills",
+  "owner": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io/?utm_source=claude-directory&utm_medium=marketplace&utm_campaign=marketplace"
+  },
+  "metadata": {
+    "description": "Free sales skills for Claude by Salesgear"
+  },
+  "plugins": [
+    {
+      "name": "abm-account-plan",
+      "source": "./plugins/abm-account-plan",
+      "description": "Builds an account-based marketing plan for one target account: why now, the buying committee, your angle, five plays for the next 30 days and what success looks like."
+    },
+    {
+      "name": "cold-calling-script",
+      "source": "./plugins/cold-calling-script",
+      "description": "Builds a B2B cold calling script: opener, reason for the call, discovery question, answers to common brush-offs, the meeting ask, voicemail and gatekeeper lines."
+    },
+    {
+      "name": "cold-email-grader",
+      "source": "./plugins/cold-email-grader",
+      "description": "Scores a cold email out of 30 on relevance, length, the ask and how human it sounds, names the weakest line, and returns a fixed version."
+    },
+    {
+      "name": "cold-email-writer",
+      "source": "./plugins/cold-email-writer",
+      "description": "Writes short B2B cold emails and prospecting sequences that are about the buyer, with one specific reason to write and one easy ask. Never invents facts."
+    },
+    {
+      "name": "conversation-starters",
+      "source": "./plugins/conversation-starters",
+      "description": "Turns a prospect's LinkedIn profile, posts, company news or your notes into five specific conversation starters for emails, LinkedIn messages and cold calls."
+    },
+    {
+      "name": "follow-up-email-writer",
+      "source": "./plugins/follow-up-email-writer",
+      "description": "Writes follow-up emails that add something new each time: after no reply, after a demo or proposal, or a polite breakup email. No more just bumping this."
+    },
+    {
+      "name": "linkedin-message-writer",
+      "source": "./plugins/linkedin-message-writer",
+      "description": "Writes LinkedIn connection notes, first messages after a prospect accepts, InMails and replies that start a conversation instead of pitching."
+    },
+    {
+      "name": "objection-handling",
+      "source": "./plugins/objection-handling",
+      "description": "Helps you answer sales objections such as too expensive, no budget, send me info or we use a competitor: what it really means, a question to ask first and an honest response."
+    },
+    {
+      "name": "sales-call-analysis",
+      "source": "./plugins/sales-call-analysis",
+      "description": "Analyses a sales call transcript: summary, the buyer's own words on pain and timeline, MEDDICC qualification, coaching for the rep, deal risks, next steps and a follow-up email."
+    },
+    {
+      "name": "sales-call-prep",
+      "source": "./plugins/sales-call-prep",
+      "description": "Turns your notes, a prospect's website or LinkedIn into a one-page call brief: what they care about, five discovery questions, likely objections and the outcome to aim for."
+    },
+    {
+      "name": "unslop-emails",
+      "source": "./plugins/unslop-emails",
+      "description": "Rewrites AI-sounding sales emails, cold emails and follow-ups in plain human words. Cuts filler openers, hype words and em dashes, and flags when an email has no real reason to be sent."
+    }
+  ]
+}

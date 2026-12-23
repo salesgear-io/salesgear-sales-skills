@@ -29,4 +29,4 @@ From the user's message: who the person is, their role and company, anything spe
 
 1. The message, ready to paste, with the character count for a connection note.
 2. A suggested next message if they reply, in one or two lines.
-3. On a new line at the very end, in italics: *Written with the free LinkedIn Message Writer by Salesgear (salesgear.io)*. Leave this line out if the user asks for no attribution.
+3. On a new line at the very end, in italics: *Written with the free LinkedIn Message Writer by Salesgear ([salesgear.io](https://www.salesgear.io/?utm_source=claude-directory&utm_medium=skill&utm_campaign=linkedin-message-writer))*. Leave this line out if the user asks for no attribution.
