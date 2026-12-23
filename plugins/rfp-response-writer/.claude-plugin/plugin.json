@@ -1,0 +1,20 @@
+{
+  "name": "rfp-response-writer",
+  "displayName": "RFP Response Writer for B2B Sales",
+  "version": "0.1.0",
+  "description": "Answers RFPs, RFIs and vendor or security questionnaires from your own material, tags each answer by confidence, flags what needs input, and drafts the executive summary.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io/?utm_source=claude-directory&utm_medium=listing&utm_campaign=rfp-response-writer",
+  "keywords": [
+    "sales",
+    "rfp",
+    "proposal",
+    "procurement",
+    "security questionnaire"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

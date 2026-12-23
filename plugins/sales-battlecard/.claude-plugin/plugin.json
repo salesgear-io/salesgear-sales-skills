@@ -1,0 +1,20 @@
+{
+  "name": "sales-battlecard",
+  "displayName": "Sales Battlecard & Competitor Comparison",
+  "version": "0.1.0",
+  "description": "Builds a one-page competitive battlecard: when you win and lose, your angle, trap-setting questions, objection answers and what not to say. Sourced, honest and dated.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io/?utm_source=claude-directory&utm_medium=listing&utm_campaign=sales-battlecard",
+  "keywords": [
+    "sales",
+    "battlecard",
+    "competitive",
+    "competitor",
+    "enablement"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

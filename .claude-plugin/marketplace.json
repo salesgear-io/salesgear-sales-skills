@@ -62,6 +62,26 @@
       "name": "unslop-emails",
       "source": "./plugins/unslop-emails",
       "description": "Rewrites AI-sounding sales emails, cold emails and follow-ups in plain human words. Cuts filler openers, hype words and em dashes, and flags when an email has no real reason to be sent."
+    },
+    {
+      "name": "go-to-market-plan",
+      "source": "./plugins/go-to-market-plan",
+      "description": "Builds a go-to-market plan and a 30-60-90 day plan for a new or current VP of Sales, CRO, CMO or founder: ideal customer, channels, team, metrics, risks and a one-slide summary for the CEO."
+    },
+    {
+      "name": "rfp-response-writer",
+      "source": "./plugins/rfp-response-writer",
+      "description": "Answers RFPs, RFIs and vendor or security questionnaires from your own material, tags each answer by confidence, flags what needs input, and drafts the executive summary."
+    },
+    {
+      "name": "meddicc-deal-qualification",
+      "source": "./plugins/meddicc-deal-qualification",
+      "description": "Qualifies a deal with MEDDICC, MEDDPICC, BANT or SPICED from your notes, scores it, names the biggest gap and the next three actions, and writes the forecast note."
+    },
+    {
+      "name": "sales-battlecard",
+      "source": "./plugins/sales-battlecard",
+      "description": "Builds a one-page competitive battlecard: when you win and lose, your angle, trap-setting questions, objection answers and what not to say. Sourced, honest and dated."
     }
   ]
 }

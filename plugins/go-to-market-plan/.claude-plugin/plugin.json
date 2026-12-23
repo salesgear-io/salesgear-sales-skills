@@ -1,0 +1,21 @@
+{
+  "name": "go-to-market-plan",
+  "displayName": "Go-to-Market Plan & 30-60-90 Day Plan for Sales Leaders",
+  "version": "0.1.0",
+  "description": "Builds a go-to-market plan and a 30-60-90 day plan for a new or current VP of Sales, CRO, CMO or founder: ideal customer, channels, team, metrics, risks and a one-slide summary for the CEO.",
+  "author": {
+    "name": "Salesgear",
+    "url": "https://www.salesgear.io"
+  },
+  "homepage": "https://www.salesgear.io/?utm_source=claude-directory&utm_medium=listing&utm_campaign=go-to-market-plan",
+  "keywords": [
+    "sales",
+    "marketing",
+    "go-to-market",
+    "gtm",
+    "sales plan",
+    "leadership"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
