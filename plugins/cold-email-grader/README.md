@@ -15,6 +15,8 @@ A free skill for salespeople, SDRs, account executives and founders who do their
 Nothing. This plugin is instructions for Claude only: no scripts, no network calls, and no data
 leaves your conversation.
 
+This skill only writes text. It does not send messages, place calls or look up anyone's contact details. If you use what it writes for cold outreach, include a clear way to opt out (an unsubscribe link or a line saying reply "no" to stop) and honour every opt-out.
+
 ## Attribution
 
 Each result ends with one line crediting Salesgear. Ask Claude to leave it out and it will.
